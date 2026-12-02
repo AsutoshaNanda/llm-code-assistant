@@ -1,6 +1,6 @@
 # Final summary: LLM Code Assistant (Unit Tests and Docstrings Generator)
 
-This file answers common interview questions about this project in plain English. The facts come from the notebook in this repo.
+This file explains the whole project in plain English: what it does, how it works, what I tried, and what the results are. The facts come from the notebook in this repo.
 
 ## 1. Summary
 
